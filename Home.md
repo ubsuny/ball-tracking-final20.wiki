@@ -6,4 +6,5 @@ The goal was to simulate a thrown ball's trajectory, create a matrix of the ball
 
 To begin, let us state what the input to this algorithm is, the balls trajectory matrix.
 
-![file:///Users/chancestarr/Desktop/balltraj.png](file:///Users/chancestarr/Desktop/balltraj.png)
+![](file:///Users/chancestarr/Desktop/balltraj.png)
+
