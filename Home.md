@@ -18,7 +18,7 @@ The above equation is used to calculate both x and y separately. x = initial vel
 
  ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/tmax.png)
 
-Where h is the maximum height obtained, and g is the acceleration due to gravity in the y direction.  This equation for t is actually multiplied by two as the path of the ball is symmetric and starts from ground, flies up to y max, and then falls down again.
+Where h is the maximum height obtained, and g is the acceleration due to gravity in the y direction.  This equation for t max, the time it takes for the ball to hit the ground, is actually multiplied by two as the path of the ball is symmetric and starts from ground, flies up to y max, and then falls down again.
 
 A square matrix was created for each time step.  A '1' was placed in the single position where the ball was located in each square frame, the rest of the matrix filled with zeros.
 
