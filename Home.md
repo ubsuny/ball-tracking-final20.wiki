@@ -6,5 +6,7 @@ The goal was to simulate a thrown ball's trajectory, create a matrix of the ball
 
 To begin, let us state what the input to this algorithm is, the balls trajectory matrix.
 
-![](file:///Users/chancestarr/Desktop/balltraj.png)
+![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/BallTraj.png)
+
+This is a simple simulation of a ball being thrown, plotting its x (horizontal distance) vs its y (vertical distance) from the origin, each point representing a different timestamp.
 
