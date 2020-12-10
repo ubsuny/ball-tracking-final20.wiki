@@ -12,7 +12,7 @@ To begin, let us state what the input to this algorithm is, the ball's trajector
 
 This is a simple simulation of a ball being thrown, plotting its x (horizontal distance) vs its y (vertical distance) from the origin, each point representing a different timestamp.
 
-The trajectory equations are basic kinematic equations from physics, $$x=v_xt+\frac{1}{2}a_xt^2$$, 
+The trajectory equations are basic kinematic equations from physics, ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/Kinematics.png) ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/tmax.png)
 
 A square matrix was created for each time step.  A '1' was placed in the single position where the ball was located in each square frame, the rest of the matrix filled with zeros.
 
