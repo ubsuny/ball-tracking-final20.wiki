@@ -1,5 +1,7 @@
 Welcome to the ball-tracking-final20 wiki!
 
+**Introduction**
+
 This project was created to fulfill the requirements of the University at Buffalo's Computational Physics class final project.
 
 The goal was to simulate a thrown ball's trajectory, create a matrix of the ball positions, and feed this matrix into an algorithm that would tell us where the ball was in each time frame.
