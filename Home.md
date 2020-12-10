@@ -14,5 +14,7 @@ A square matrix was created for each time step.  A '1' was placed in the single 
 
 This matrix was the only piece of information to carry over to the tracking algorithm.
 
+#The Tracking Algorithm
+
 
 
