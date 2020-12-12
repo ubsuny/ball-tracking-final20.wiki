@@ -1,16 +1,18 @@
-Welcome to the ball-tracking-final20 wiki!
+# Welcome to the ball-tracking-final20 wiki!
 
-**Introduction**
+## Background
 
 This project was created to fulfill the requirements of the University at Buffalo's Computational Physics class final project.
 
-The goal was to simulate a thrown ball's trajectory, create a matrix of the ball positions, and feed this matrix into an algorithm that would tell us where the ball was in each time frame.
+Our goal is simple - to track the trajectory of the ball by feeding this matrix into an algorithm that will tell us the ball's location at each instance in time.
 
-To begin, let us state what the input to this algorithm is, the ball's trajectory matrix.
+Let's begin with the physics, shall we?
+
+This is a simple simulation of a ball being thrown. The ball's x-position (its horizontal distance from origin), and its y-position (vertical distance from origin), represents a point at '1' step in time. With time coming into the equation, the data entering our algorithm will be 3-dimensional and will represent a sequence of 'snapshots' of the ball's trajectory over time.
+
+Below, we simulate the trajectory of a ball being thrown with a given set of initial conditions.
 
 ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/BallTraj.png)
-
-This is a simple simulation of a ball being thrown, plotting its x (horizontal distance) vs its y (vertical distance) from the origin, each point representing a different timestamp.
 
 The trajectory equations are basic kinematic equations from physics, ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/Kinematics.png)
 
@@ -41,4 +43,13 @@ The result of the dot product of z and M is a column vector containing the numbe
 
 Finding the column of the ball's coordinate is the exact same procedure as finding the row with the one difference of switching the order of the dot product.
 
+## What computational solutions / algorithms are available?
+**1. Scipy.sparse.find**
+     TODO: Describe the algorithm.
+
+**2. Particle Filtering Algorithm**
+     TODO: Describe the algorithm.
+
+**3. Convolutional Neural Networks**
+     TODO: Describe the algorithm.
 
