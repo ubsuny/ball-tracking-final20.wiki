@@ -43,6 +43,12 @@ The result of the dot product of z and M is a column vector containing the numbe
 
 Finding the column of the ball's coordinate is the exact same procedure as finding the row with the one difference of switching the order of the dot product.
 
+Below are the results of an example run, comparing the simulation data to the tracking algorithm:
+
+![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/ballComplete.png)
+
+As can be seen from the above plot, it was successful.
+
 ## What computational solutions / algorithms are available?
 **1. Scipy.sparse.find**
      TODO: Describe the algorithm.
