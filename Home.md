@@ -50,12 +50,32 @@ Below are the results of an example run, comparing the simulation data to the tr
 As can be seen from the above plot, it was successful.
 
 ## What computational solutions / algorithms are available?
-**1. Scipy.sparse.find**
-     TODO: Describe the algorithm.
+**1. Scipy.sparse.find(A)**
+
+     This algorithm is within the scipy.sparse package, and it returns the indices of the nonzero element 'A'. 
+     By being a method within the sparse matrix class, it takes advantage of the way in which the sparse matrices are stored.
+     In our problem, we're tasked with efficiently finding the nonzero element of matrix - the indices of that element being the ball's 
+     trajectory at an instance in one time. This method has exactly what we're looking for. More specifically, since we are looking for a 
+     single nonzero element, we won't run into an error (e.g. having multiple nonzero elements with the same value).
+
 
 **2. Particle Filtering Algorithm**
-     TODO: Describe the algorithm.
+     
+     This algorithm is more complex than the one listed above. It differs in that it has a broader range of applications, as well
+     as has the ability to operate on a video sequence. (e.g. if we're dealing with a video sequence in color, this algorithm is better 
+     equipped to help us with tracking the movement of an object.) A video that has consists of a range of values which represents a range of 
+     colors.
+
+     The set of particles represent the posterior distribution of some stochastic process. (TODO: Add photo of a stochastic process)
+     Each particle has an associated weight, which tell us about the likelihood of that particle being sampled.
+
+     In our problem, each state represents the position of the ball at a particular step in time.
 
 **3. Convolutional Neural Networks**
      TODO: Describe the algorithm.
 
+## Are there any analytical solutions?
+   
+      For our particular problem, yes. There's an analytical solution that can be derived due to the nature of our problem - the trajectory of 
+      a ball. When it comes to finding an analytical solution to tracking a ball being kicked around in a video, I highly doubt that there is. 
+      I think that this is the perfect example of two similar problems (predicting a ball's trajectory vs recognizing and tracking a ball.)
