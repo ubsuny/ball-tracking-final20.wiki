@@ -8,6 +8,8 @@ Our goal is simple - to track the trajectory of the ball by feeding this matrix 
 
 Let's begin with the physics, shall we?
 
+## Derive the Physics
+
 This is a simple simulation of a ball being thrown. The ball's x-position (its horizontal distance from origin), and its y-position (vertical distance from origin), represents a point at '1' step in time. With time coming into the equation, the data entering our algorithm will be 3-dimensional and will represent a sequence of 'snapshots' of the ball's trajectory over time.
 
 Below, we simulate the trajectory of a ball being thrown with a given set of initial conditions.
@@ -40,11 +42,17 @@ This matrix was the only piece of information to carry over to the tracking algo
      
      This algorithm is more complex than the one listed above. It differs in that it has a broader range of applications, as well
      as has the ability to operate on a video sequence. (e.g. if we're dealing with a video sequence in color, this algorithm is better 
-     equipped to help us with tracking the movement of an object.) A video that has consists of a range of values which represents a range of 
-     colors.
+     equipped to help us with tracking the movement of an object.) The entries in these matrices take on a range of values from 0-255.
+     Therefore, using a method such as the one listed above would be disadvantageous.
+     
+     **Theory**
+     In the Particle Filtering Algorithm, 'particles' represent the posterior distribution of some stochastic process. In our case, this 
+     stochastic process is the trajectory of the ball. Each particle has an associated weight, which tells us about the likelihood of that 
+     particle being sampled by the probability density function.
 
      The set of particles represent the posterior distribution of some stochastic process. (TODO: Add photo of a stochastic process)
-     Each particle has an associated weight, which tell us about the likelihood of that particle being sampled.
+     Each particle has an associated weight, which tell us about the likelihood of that particle being sampled by the probability density 
+     function.
 
      In our problem, each state represents the position of the ball at a particular step in time.
 
