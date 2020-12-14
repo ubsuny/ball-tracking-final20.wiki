@@ -2,11 +2,27 @@
 
 ## Background
 
-This project was created to fulfill the requirements of the University at Buffalo's Computational Physics class final project.
+This project was created to fulfill the requirements of the _University at Buffalo's Computational Physics_ class final project.
 
-Our goal is simple - to track the trajectory of the ball by feeding this matrix into an algorithm that will tell us the ball's location at each instance in time.
+Our goal is simple - to develop an algorithm that can track the trajectory of the ball. However, before we can jump into this, we need to understand what object tracking is.
 
-Let's begin with the physics, shall we?
+### Object Tracking
+
+What does object tracking consist of?
+
+The goal of object tracking is to have the ability to notice or detect the presence of an object within an image. Irrespective of the detection algorithm being implemented, each of these method deal with matrices. One of the most popular methods being used in object detection is Convolutional Neural Networks. However, the goal of each method is to extract as much info as possible out of a matrix of pixel values. 
+
+Examples of Object Detection algorithms:
+1. Edge Detection
+2. Scale-Invariant Feature Transform (SIFT)
+3. Speeded Up Robust Feature (SURF)
+4. Fast R-CNN
+
+Just to name a few.
+
+And although there are many algorithms to choose from, we must develop one that's specific to our problem. For example, our problem is relatively simple. We wish to track the trajectory of the ball. Something that is very easy for us to do is to represent that ball within the matrices as a nonzero element. In that case, we'd be dealing with a sparse matrix - finding the index of the nonzero element inside of a sparse matrix should be relatively straight forward.
+
+To further illustrate our problem, let's take a look at the physics, shall we?
 
 ## Derive the Physics
 
@@ -47,9 +63,11 @@ Below is a graphic which explains the thought process behind the Particle Filter
 
 In the image above, each of these distributions occur at a specific time step.
 
-For a nonlinear and non-Gaussian models:
+For a nonlinear and non-Gaussian models, we need to approximate the posterior distribution. Below, the posterior distribution is approximated as 
 
 ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/Posterior%20Distribution.png)
+
+Where xk is the indicative of the state at time instance t, wk is the weight matrix for state xk at time instance t, deltak is the Dirac-delta function for xk, and Nk is the total # of particles at state k.
 
 The set of particles represent the posterior distribution of some stochastic process. Each particle has an associated weight, which tell us about the likelihood of that particle being sampled by the probability density function. In our problem, each state represents the position of the ball at a particular step in time.
 
