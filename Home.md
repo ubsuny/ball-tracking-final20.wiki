@@ -136,3 +136,5 @@ Below are the results of an example run, comparing the simulation data to the tr
 As can be seen from the above plot, it was successful.
 
 ## Why do we use this?
+
+This algorithm was chosen (and developed) for a very specific application - tracking the trajectory of a particle moving throughout a frame. Since there is only one nonzero element in each of the 2D matrices, we're tasked with finding it. Additionally, due to the nature of our problem, we're able to approximate the position of the ball by tying its coordinates with the indices the matrices. In other cases, this will not be the case. In actuality, this is similar to finding a single black pixel, within a sea of white pixels.
