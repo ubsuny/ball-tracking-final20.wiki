@@ -82,8 +82,12 @@ The set of particles represent the posterior distribution of some stochastic pro
 
 ### Pros and Cons:
 _Pros:_
+* Can operate on video sequences
+* 
 
 _Cons:_
+*
+*
 
 **3. Simple Online and Real-Time Tracking (SORT) algorithm**
 
@@ -97,9 +101,12 @@ The methodology is as follows:
 
 ### Pros and Cons
 _Pros:_
+* Can track multiple objects
+* Computationally efficient
 
 _Cons:_
-
+* 
+*
 
 ## Are there any analytical solutions?
    
