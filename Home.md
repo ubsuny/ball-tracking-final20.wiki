@@ -54,11 +54,11 @@ In our problem, we're tasked with finding the nonzero element of matrix - the in
 ### Pros and Cons:
 _Pros:_
 * The method is easy to implement
-* Since it's implemented in scipy, it utilizes and accelerated library, translating into computational efficiency
+* Since it's implemented in scipy, it utilizes an accelerated library, translating into computational efficiency
 
 _Cons:_
 * Has very limited use
-* Deals with sparse matrices, applications of interest to us (e.g. tracking object) are not sparse and contains plenty of information
+* Deals with sparse matrices, applications of interest to us (e.g. object tracking) aren't sparse typically
 
 **2. Particle Filtering Algorithm**
      
@@ -81,6 +81,9 @@ Where xk is the indicative of the state at time instance t, wk is the weight mat
 The set of particles represent the posterior distribution of some stochastic process. Each particle has an associated weight, which tell us about the likelihood of that particle being sampled by the probability density function. In our problem, each state represents the position of the ball at a given time instance.
 
 ### Pros and Cons:
+_Pros:_
+
+_Cons:_
 
 **3. Simple Online and Real-Time Tracking (SORT) algorithm**
 
@@ -93,6 +96,9 @@ The methodology is as follows:
 * Manage the Lifespan of Tracked Objects 
 
 ### Pros and Cons
+_Pros:_
+
+_Cons:_
 
 
 ## Are there any analytical solutions?
