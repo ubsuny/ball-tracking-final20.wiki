@@ -83,11 +83,11 @@ The set of particles represent the posterior distribution of some stochastic pro
 ### Pros and Cons:
 _Pros:_
 * Can operate on video sequences
-* 
+* Works for high dimensional systems
 
 _Cons:_
-*
-*
+* Computationally expensive
+* Difficult to measure performance of Particle Filter
 
 **3. Simple Online and Real-Time Tracking (SORT) algorithm**
 
@@ -106,7 +106,7 @@ _Pros:_
 
 _Cons:_
 * 
-*
+* 
 
 ## Are there any analytical solutions?
    
