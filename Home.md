@@ -51,6 +51,15 @@ This algorithm sits within the scipy.sparse package. As a result, it only operat
 
 In our problem, we're tasked with finding the nonzero element of matrix - the indices of the element being the ball's trajectory at an instance in time. In regard to finding the nonzero element and retrieving the ball's position, this method is perfect. More specifically, since we are looking for a single nonzero element, we don't have to worry about running into an error (e.g. having multiple nonzero elements with the same value).
 
+### Pros and Cons:
+_Pros:_
+* The method is easy to implement
+* Since it's implemented in scipy, it utilizes and accelerated library, translating into computational efficiency
+
+_Cons:_
+* Has very limited use
+* Deals with sparse matrices, applications of interest to us (e.g. tracking object) are not sparse and contains plenty of information
+
 **2. Particle Filtering Algorithm**
      
 This algorithm is more complex than the one listed above. It differs in that it has a broader range of applications, as well as possessing the ability to operate on a video sequence (e.g. if we're dealing with a video sequence in color, this algorithm is better equipped to help us with tracking the movement of an object).
@@ -71,6 +80,8 @@ Where xk is the indicative of the state at time instance t, wk is the weight mat
 
 The set of particles represent the posterior distribution of some stochastic process. Each particle has an associated weight, which tell us about the likelihood of that particle being sampled by the probability density function. In our problem, each state represents the position of the ball at a given time instance.
 
+### Pros and Cons:
+
 **3. Simple Online and Real-Time Tracking (SORT) algorithm**
 
 This algorithm can track multiple objects efficiently, allowing for online and realtime applications. Additionally, it combines the basic principles of the Kalman Filter and Hungarian algorithm.
@@ -80,6 +91,9 @@ The methodology is as follows:
 * Propagate Objects into Future Frames - once detected, bounding boxes are used to update the target state via a Kalman Filter
 * Associate Current Detections and w/ Existing Objects - Assignment is solved via the Hungarian algorithm 
 * Manage the Lifespan of Tracked Objects 
+
+### Pros and Cons
+
 
 ## Are there any analytical solutions?
    
