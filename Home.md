@@ -69,10 +69,17 @@ For a nonlinear and non-Gaussian models, we need to approximate the posterior di
 
 Where xk is the indicative of the state at time instance t, wk is the weight matrix for state xk at time instance t, deltak is the Dirac-delta function for xk, and Nk is the total # of particles at state k.
 
-The set of particles represent the posterior distribution of some stochastic process. Each particle has an associated weight, which tell us about the likelihood of that particle being sampled by the probability density function. In our problem, each state represents the position of the ball at a particular step in time.
+The set of particles represent the posterior distribution of some stochastic process. Each particle has an associated weight, which tell us about the likelihood of that particle being sampled by the probability density function. In our problem, each state represents the position of the ball at a given time instance.
 
-**3. Convolutional Neural Networks**
-     TODO: Describe the algorithm.
+**3. Simple Online and Real-Time Tracking (SORT) algorithm**
+
+This algorithm can track multiple objects efficiently, allowing for online and realtime applications. Additionally, it combines the basic principles of the Kalman Filter and Hungarian algorithm.
+
+The methodology is as follows:
+* Detection - utilizes the Faster Region Convolutional Neural Network framework
+* Propagate Objects into Future Frames - once detected, bounding boxes are used to update the target state via a Kalman Filter
+* Associate Current Detections and w/ Existing Objects - Assignment is solved via the Hungarian algorithm 
+* Manage the Lifespan of Tracked Objects 
 
 ## Are there any analytical solutions?
    
