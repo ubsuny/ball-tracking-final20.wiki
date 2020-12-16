@@ -34,7 +34,7 @@ The trajectory equations are basic kinematic equations from physics,![](https://
 
 The above equation is used to calculate both x and y separately. x = initial velocity of x * time + 0.5 * the acceleration in the x direction * time squared.  Of course, we know from physics that a ball throw will have no acceleration in the x direction, so the equation simplifies to x = initial velocity of x * time for as long as the ball hasn't hit the ground. For the y coordinate, y = initial velocity of y * time + 0.5 * the acceleration in the y direction * time squared.
 
-![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/tmax.png)
+![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/time.png)
 
 Where h is the maximum height obtained, and g is the acceleration due to gravity in the y direction.  This equation for t max, the time it takes for the ball to hit the ground, is actually multiplied by two as the path of the ball is symmetric and starts from ground, flies up to y max, and then falls down again.
 
