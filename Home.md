@@ -72,7 +72,7 @@ In the image above, each of these distributions occur at a specific time step.
 
 For a nonlinear and non-Gaussian models, we need to approximate the posterior distribution. Below, the posterior distribution is approximated as 
 
-![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/Posterior%20Distribution.png)
+![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/posterior.png)
 
 Where xk is the indicative of the state at time instance t, wk is the weight matrix for state xk at time instance t, deltak is the Dirac-delta function for xk, and Nk is the total # of particles at state k.
 
