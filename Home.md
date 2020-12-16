@@ -10,7 +10,7 @@ Our goal is simple - to develop an algorithm that can track the trajectory of th
 
 What does object tracking consist of?
 
-The goal of object tracking is to have the ability to notice or detect the presence of an object, and then the ability to track is as well. Irrespective of the detection algorithm being implemented, each of these methods deal with matrices. One of the most popular methods being used in object detection is Convolutional Neural Networks. However, the goal of each method is to extract as much info as possible out of a matrix of pixel values. 
+The goal of object tracking is to have the ability to notice or detect the presence of an object, and then being able to track the object(s) across each frame. Irrespective of the detection algorithm being implemented, each of these methods deal with matrices. Below are a few examples of some object detection algorithms.
 
 Examples of Object Detection algorithms:
 1. Edge Detection
@@ -18,9 +18,7 @@ Examples of Object Detection algorithms:
 3. Speeded Up Robust Feature (SURF)
 4. Fast R-CNN
 
-Just to name a few.
-
-And although there are many algorithms to choose from, we must develop one that's specific to our problem. For example, our problem is relatively simple. We wish to track the trajectory of the ball. Something that is very easy for us to do is to represent that ball within the matrices as a nonzero element. In that case, we'd be dealing with a sparse matrix - finding the index of the nonzero element inside of a sparse matrix should be relatively straight forward.
+There are many algorithms to choose from; there, we must develop one that's specific to our problem. Our problem is relatively simple, we wish to track the trajectory of the ball. This is something that is very easy for us to accomplish. We can simply represent the ball with each matrix as a nonzero element (e.g. '1'), all other entries being zero. In that case, we'd be dealing with a sparse matrix. Finding the index of the nonzero element of a sparse matrix should be relatively straight forward.
 
 To further illustrate our problem, let's take a look at the physics, shall we?
 
@@ -102,15 +100,15 @@ The methodology is as follows:
 ### Pros and Cons
 _Pros:_
 * Can track multiple objects
-* Computationally efficient
+* High-accuracy
 
 _Cons:_
-* 
+* Computationally expensive
 * 
 
 ## Are there any analytical solutions?
    
-For our particular problem, yes. There's an analytical solution that can be derived due to the nature of our problem - the trajectory of a ball. When it comes to finding an analytical solution to tracking a ball being kicked around in a video, I highly doubt that there is. I think that this is the perfect example of two similar problems (predicting a ball's trajectory vs recognizing and tracking a ball.)
+For our particular problem, yes. An analytical solution can be derived from the kinematic equations, this is simply due to the nature of our problem. When it comes to finding an analytical solution to tracking a ball being kicked around in a video, I highly doubt that one would exist. 
 
 ## What do we use?
 **The Tracking Algorithm**
@@ -137,4 +135,4 @@ As can be seen from the above plot, it was successful.
 
 ## Why do we use this?
 
-This algorithm was chosen (and developed) for a very specific application - tracking the trajectory of a particle moving throughout a frame. Since there is only one nonzero element in each of the 2D matrices, we're tasked with finding it. Additionally, due to the nature of our problem, we're able to approximate the position of the ball by tying its coordinates with the indices the matrices. In other cases, this will not be the case. In actuality, this is similar to finding a single black pixel, within a sea of white pixels.
+This algorithm was chosen (and developed) for a very specific application - tracking the trajectory of a ball. One advantage to formulating the problem this way (i.e. the ball being represented as a '1' within a matrix) is that we don't have to worry about this such as edge detection, inclusions, blurs, etc. Additionally, due to the nature of our problem, we're able to approximate the position of the ball by tying its coordinates with the indices of the matrices. This can be thought of as finding a needle within a haystack.
