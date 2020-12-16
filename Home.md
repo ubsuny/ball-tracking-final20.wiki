@@ -132,6 +132,8 @@ Below are the results of an example run, comparing the simulation data to the tr
 
 As can be seen from the above plot, it was successful.
 
+Some error is evident in this system.  This is due to the fact that to make a continuous number line fit into a discrete matrix, we rounded the x and y coordinates down in order to have them fit in a matrix box.  Each matrix box is an integer value, so the decimal of the coordinates was erased.  This however gives us a well defined maximum average error of 0.5, half the size of a matrix box, across the board. However, the maximum error possible for a single box is .99999 repeating, as we rounded down to the nearest integer in constructing the matrix.
+
 ## Why do we use this?
 
 This algorithm was chosen (and developed) for a very specific application - tracking the trajectory of a ball. One advantage to formulating the problem this way (i.e. the ball being represented as a '1' within a matrix) is that we don't have to worry about this such as edge detection, inclusions, blurs, etc. Additionally, due to the nature of our problem, we're able to approximate the position of the ball by tying its coordinates with the indices of the matrices.
