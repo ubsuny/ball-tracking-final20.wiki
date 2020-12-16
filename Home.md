@@ -148,6 +148,13 @@ Our algorithm does the exact same thing as numpy.nonzero, which returns the indi
 
 # References
 
-A brief overview of the dot product: https://tutorial.math.lamar.edu/classes/calcii/dotproduct.aspx
+1. Documentation on scipy.sparse.find() : https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.find.html
 
-An overview of Numpy's nonzero function: https://numpy.org/doc/stable/reference/generated/numpy.nonzero.html
+2. Article with useful information on Particle Filters: https://towardsdatascience.com/particle-filter-a-hero-in-the-world-of-non-linearity-and-non-gaussian-6d8947f4a3dc
+
+3. Simple Online and Real-Time tracking (SORT) algorithm: https://arxiv.org/abs/1602.00763
+
+4. A brief overview of the dot product: https://tutorial.math.lamar.edu/classes/calcii/dotproduct.aspx
+
+5. An overview of Numpy's nonzero function: https://numpy.org/doc/stable/reference/generated/numpy.nonzero.html
+
