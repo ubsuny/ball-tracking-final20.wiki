@@ -104,7 +104,6 @@ _Pros:_
 
 _Cons:_
 * Computationally expensive
-* 
 
 ## Are there any analytical solutions?
    
