@@ -10,7 +10,7 @@ Our goal is simple - to develop an algorithm that can track the trajectory of th
 
 What does object tracking consist of?
 
-The goal of object tracking is to have the ability to notice or detect the presence of an object within an image. Irrespective of the detection algorithm being implemented, each of these method deal with matrices. One of the most popular methods being used in object detection is Convolutional Neural Networks. However, the goal of each method is to extract as much info as possible out of a matrix of pixel values. 
+The goal of object tracking is to have the ability to notice or detect the presence of an object, and then the ability to track is as well. Irrespective of the detection algorithm being implemented, each of these methods deal with matrices. One of the most popular methods being used in object detection is Convolutional Neural Networks. However, the goal of each method is to extract as much info as possible out of a matrix of pixel values. 
 
 Examples of Object Detection algorithms:
 1. Edge Detection
