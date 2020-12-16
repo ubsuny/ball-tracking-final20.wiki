@@ -45,6 +45,8 @@ This matrix was the only piece of information to carry over to the tracking algo
 ## What computational solutions / algorithms are available?
 **1. Scipy.sparse.find(A)**
 
+References: [see here](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.find.html)
+
 This algorithm sits within the scipy.sparse package. As a result, it only operates on sparse matrices - returning the indices of the nonzero element 'A'. By being a method within the sparse matrix class, it can take advantage of the way in which the sparse matrices are stored. This is very important since sparse matrices have the potential to reduce the complexity of 'finding' an element. Instead of iterating through each column and each row, we can take advantage of the structure of the matrix.
 
 In our problem, we're tasked with finding the nonzero element of matrix - the indices of the element being the ball's trajectory at an instance in time. In regard to finding the nonzero element and retrieving the ball's position, this method is perfect. More specifically, since we are looking for a single nonzero element, we don't have to worry about running into an error (e.g. having multiple nonzero elements with the same value).
@@ -59,6 +61,8 @@ _Cons:_
 * Deals with sparse matrices, applications of interest to us (e.g. object tracking) aren't sparse typically
 
 **2. Particle Filtering Algorithm**
+
+References: [see here](https://towardsdatascience.com/particle-filter-a-hero-in-the-world-of-non-linearity-and-non-gaussian-6d8947f4a3dc)
      
 This algorithm is more complex than the one listed above. It differs in that it has a broader range of applications, as well as possessing the ability to operate on a video sequence (e.g. if we're dealing with a video sequence in color, this algorithm is better equipped to help us with tracking the movement of an object).
      
@@ -86,6 +90,8 @@ _Cons:_
 * Difficult to measure performance of Particle Filter
 
 **3. Simple Online and Real-Time Tracking (SORT) algorithm**
+
+References: [see here](https://arxiv.org/abs/1602.00763)
 
 This algorithm can track multiple objects efficiently, allowing for online and realtime applications. Additionally, it combines the basic principles of the Kalman Filter and Hungarian algorithm.
 
