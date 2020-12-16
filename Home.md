@@ -1,22 +1,16 @@
 # Welcome to the ball-tracking-final20 wiki!
 
-## Introduction
-
-in this project we have done tracking of ball. Object tracking across each frame can be done using many algorithms.
-we are linear algebra. we are representing the call with non zero matrix element and other entry with zero. now finding the non zero element of the matrix. Simple simulation of ball being thrown has been used. And final matrix from this has been used to feed out the coordinate in the trajectory of matrix for the location of ball. Algorithm consists of different type of matrix calculation for finding out the location of the ball. A polt with simulation and track results showing that the algorithm is working sucessful.
-Error in results can be explained on the basis that discrete matrix has been used to make the continuous number line fit. The best advantage of this algorithm is that we don't need to worry about the image problems like edge detection ot blurs.
-
 ## Background
 
 This project was created to fulfill the requirements of the _University at Buffalo's Computational Physics_ class final project.
 
-Our goal is simple - to develop an algorithm that can track the trajectory of the ball. However, before we can jump into this, we need to understand what object tracking is.
+Our goal is simple - to develop an algorithm that can track the trajectory of the ball. However, before we can jump into this, we need to possess a solid understanding of what object tracking is.
 
 ### Object Tracking
 
 What does object tracking consist of?
 
-The goal of object tracking is to have the ability to notice or detect the presence of an object, and then being able to track the object(s) across each frame. Irrespective of the detection algorithm being implemented, each of these methods deal with matrices. Below are a few examples of some object detection algorithms.
+The goal of object tracking is to have the ability to detect the presence of an object, while also being able to track the object across multiple frames. Below are a few examples of object detection algorithms.
 
 Examples of Object Detection algorithms:
 1. Edge Detection
@@ -24,13 +18,13 @@ Examples of Object Detection algorithms:
 3. Speeded Up Robust Feature (SURF)
 4. Fast R-CNN
 
-There are many algorithms to choose from; there, we must develop one that's specific to our problem. Our problem is relatively simple, we wish to track the trajectory of the ball. This is something that is very easy for us to accomplish. We can simply represent the ball with each matrix as a nonzero element (e.g. '1'), all other entries being zero. In that case, we'd be dealing with a sparse matrix. Finding the index of the nonzero element of a sparse matrix should be relatively straight forward.
+With so many algorithms to choose from, we must develop (or choose) one that makes sense for our problem. Our problem is relatively simple, we wish to track the trajectory of the ball. This problem in particular is something that is very easy for us to solve. We can simply represent the ball as a '1', with all other entries being zero. In that case, we'd be dealing with a sparse matrix. We can take advantage of this structure, allowing us to find the element with relative ease.
 
 To further illustrate our problem, let's take a look at the physics, shall we?
 
 ## Derive the Physics
 
-This is a simple simulation of a ball being thrown. The ball's x-position (its horizontal distance from origin), and its y-position (vertical distance from origin), represents a point at '1' step in time. With time coming into the equation, the data entering our algorithm will be 3-dimensional and will represent a sequence of 'snapshots' of the ball's trajectory over time.
+This is a simple simulation of a ball being thrown. The ball's x-position (its horizontal distance from origin), and its y-position (vertical distance from origin), represents the ball's position at an instant in time. With time coming into the equation, the data entering our algorithm will be 3-dimensional and will represent a sequence of 'snapshots' of the ball's trajectory over time.
 
 Below, we simulate the trajectory of a ball being thrown with a given set of initial conditions.
 
@@ -44,7 +38,7 @@ The above equation is used to calculate both x and y separately. x = initial vel
 
 Where h is the maximum height obtained, and g is the acceleration due to gravity in the y direction.  This equation for t max, the time it takes for the ball to hit the ground, is actually multiplied by two as the path of the ball is symmetric and starts from ground, flies up to y max, and then falls down again.
 
-A square matrix was created for each time step.  The ball's position was put into integer grid boxes, rounding its actual position out to the lower integer.  This was how the continuous data was made into a matrix of grid coordinates. A '1' was placed in the single position where the ball was located in each square frame, the rest of the matrix filled with zeros.
+A square matrix is created for each time step.  The ball's position is put into integer grid boxes, rounding its actual position out to the lower integer.  Essentially, we're discretizing the data.  A '1' was placed in the single position where the ball was located in each square frame, the rest of the matrix filled with zeros.
 
 This matrix was the only piece of information to carry over to the tracking algorithm.
 
@@ -68,7 +62,7 @@ _Cons:_
      
 This algorithm is more complex than the one listed above. It differs in that it has a broader range of applications, as well as possessing the ability to operate on a video sequence (e.g. if we're dealing with a video sequence in color, this algorithm is better equipped to help us with tracking the movement of an object).
      
-In the Particle Filtering Algorithm, 'particles' represent the posterior distribution of some stochastic process. In our case, this stochastic process is the trajectory of the ball. Each particle has an associated weight, which tells us about the likelihood of that particle being sampled by the probability density function.
+In the Particle Filtering Algorithm, the set of 'particles' represent the posterior distribution of some stochastic process. In our case, this stochastic process is the trajectory of the ball. Each particle has an associated weight, which tells us about the likelihood of that particle being sampled by the probability density function. In our problem, each state represents the position of the ball at a given time instance.
 
 Below is a graphic which explains the thought process behind the Particle Filtering Algorithm:
 
@@ -82,12 +76,10 @@ For a nonlinear and non-Gaussian models, we need to approximate the posterior di
 
 Where xk is the indicative of the state at time instance t, wk is the weight matrix for state xk at time instance t, deltak is the Dirac-delta function for xk, and Nk is the total # of particles at state k.
 
-The set of particles represent the posterior distribution of some stochastic process. Each particle has an associated weight, which tell us about the likelihood of that particle being sampled by the probability density function. In our problem, each state represents the position of the ball at a given time instance.
-
 ### Pros and Cons:
 _Pros:_
 * Can operate on video sequences
-* Works for high dimensional systems
+* Works for high-dimensional systems
 
 _Cons:_
 * Computationally expensive
