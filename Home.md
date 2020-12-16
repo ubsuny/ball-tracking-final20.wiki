@@ -135,4 +135,4 @@ As can be seen from the above plot, it was successful.
 
 ## Why do we use this?
 
-This algorithm was chosen (and developed) for a very specific application - tracking the trajectory of a ball. One advantage to formulating the problem this way (i.e. the ball being represented as a '1' within a matrix) is that we don't have to worry about this such as edge detection, inclusions, blurs, etc. Additionally, due to the nature of our problem, we're able to approximate the position of the ball by tying its coordinates with the indices of the matrices. This can be thought of as finding a needle within a haystack.
+This algorithm was chosen (and developed) for a very specific application - tracking the trajectory of a ball. One advantage to formulating the problem this way (i.e. the ball being represented as a '1' within a matrix) is that we don't have to worry about this such as edge detection, inclusions, blurs, etc. Additionally, due to the nature of our problem, we're able to approximate the position of the ball by tying its coordinates with the indices of the matrices.
