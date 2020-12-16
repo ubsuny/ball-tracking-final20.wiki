@@ -1,5 +1,11 @@
 # Welcome to the ball-tracking-final20 wiki!
 
+## Introduction
+
+in this project we have done tracking of ball. Object tracking across each frame can be done using many algorithms.
+we are linear algebra. we are representing the call with non zero matrix element and other entry with zero. now finding the non zero element of the matrix. Simple simulation of ball being thrown has been used. And final matrix from this has been used to feed out the coordinate in the trajectory of matrix for the location of ball. Algorithm consists of different type of matrix calculation for finding out the location of the ball. A polt with simulation and track results showing that the algorithm is working sucessful.
+Error in results can be explained on the basis that discrete matrix has been used to make the continuous number line fit. The best advantage of this algorithm is that we don't need to worry about the image problems like edge detection ot blurs.
+
 ## Background
 
 This project was created to fulfill the requirements of the _University at Buffalo's Computational Physics_ class final project.
@@ -30,7 +36,7 @@ Below, we simulate the trajectory of a ball being thrown with a given set of ini
 
 ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/BallTraj.png)
 
-The trajectory equations are basic kinematic equations from physics,![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/kinematic1.png "width=1")
+The trajectory equations are basic kinematic equations from physics,![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/kinematic1.png "width=1mm")
 
 The above equation is used to calculate both x and y separately. x = initial velocity of x * time + 0.5 * the acceleration in the x direction * time squared.  Of course, we know from physics that a ball throw will have no acceleration in the x direction, so the equation simplifies to x = initial velocity of x * time for as long as the ball hasn't hit the ground. For the y coordinate, y = initial velocity of y * time + 0.5 * the acceleration in the y direction * time squared.
 
