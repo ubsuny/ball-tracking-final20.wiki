@@ -30,7 +30,7 @@ Below, we simulate the trajectory of a ball being thrown with a given set of ini
 
 ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/BallTraj.png)
 
-The trajectory equations are basic kinematic equations from physics,![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/kinematic1.png "width=40")
+The trajectory equations are basic kinematic equations from physics,![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/kinematic1.png "width=10")
 
 The above equation is used to calculate both x and y separately. x = initial velocity of x * time + 0.5 * the acceleration in the x direction * time squared.  Of course, we know from physics that a ball throw will have no acceleration in the x direction, so the equation simplifies to x = initial velocity of x * time for as long as the ball hasn't hit the ground. For the y coordinate, y = initial velocity of y * time + 0.5 * the acceleration in the y direction * time squared.
 
