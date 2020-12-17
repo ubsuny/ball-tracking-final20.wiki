@@ -138,7 +138,7 @@ This algorithm was chosen (and developed) for a very specific application - trac
 
 ## Comparison of our algorithm to numpy/scipy implementations:
 
-Our algorithm does the exact same thing as numpy.nonzero, which returns the indices of the nonzero elements of a matrix.  Both are very fast algorithms.  As we were unable to find a source on how exactly numpy.nonzero works, we are unable to offer further comparison.
+Our algorithm does the exact same thing as numpy.nonzero, which returns the indices of the nonzero elements of a matrix.  Both are very fast algorithms, however our algorithm runs faster than numpy.nonzero for a certain range of matrix sizes (matrices not to big or not to small).  See the example notebook for examples.
 
 # References
 
