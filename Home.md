@@ -4,7 +4,7 @@
 
 This project was created to fulfill the requirements of the _University at Buffalo's Computational Physics_ class final project.
 
-Our goal is simple - to develop an algorithm that can track the trajectory of a ball. However, before we can jump into this, we need to possess a solid understanding of what object tracking is.
+Our goal is to develop an algorithm that can track the trajectory of a ball. However, before we can jump into this, we need to possess a solid understanding of what object tracking is.
 
 ### Object Tracking
 
