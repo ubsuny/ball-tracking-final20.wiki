@@ -47,12 +47,6 @@ In the Particle Filtering Algorithm, the set of 'particles' represent the poster
 Below is a graphic which explains the thought process behind the Particle Filtering Algorithm:
 ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/Particle%20Filter%20Graphic.png)
 
-For nonlinear and non-Gaussian models, we need to approximate the posterior distribution. Below, the posterior distribution is approximated as 
-
-![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/posterior.png)
-
-Where xk is the indicative of the state at time instance t, wk is the weight matrix for state xk at time instance t, deltak is the Dirac-delta function for xk, and Nk is the total # of particles at state k.
-
 ### Pros and Cons:
 _Pros:_
 * Can operate on video sequences
@@ -75,7 +69,9 @@ The methodology is as follows:
 ### Pros and Cons
 _Pros:_
 * Can track multiple objects
-* High-accuracy
+* Computational efficient
+
+_Cons:_
 
 ## Are there any analytical solutions?
    
