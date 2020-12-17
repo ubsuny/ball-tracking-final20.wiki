@@ -81,6 +81,8 @@ For our particular problem, yes. An analytical solution can be derived from the 
 
 ## What do we use?
 
+Our goal was to simulate a ball thrown, and feed in its data matrix into an algorithm that would track the ball's position.
+
 ## Derive the Physics
 
 This is a simple simulation of a ball being thrown. The ball's x-position (its horizontal distance from origin), and its y-position (vertical distance from origin), represents the ball's position at an instant in time. With time coming into the equation, the data entering our algorithm will be 3-dimensional and will represent a sequence of 'snapshots' of the ball's trajectory over time.
