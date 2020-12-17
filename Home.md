@@ -80,9 +80,6 @@ _Pros:_
 * Can track multiple objects
 * High-accuracy
 
-_Cons:_
-* Computationally expensive
-
 ## Are there any analytical solutions?
    
 For our particular problem, yes. An analytical solution can be derived from the kinematic equations, this is simply due to the nature of our problem. When it comes to finding an analytical solution to tracking a ball being kicked around in a video, I highly doubt that one would exist. 
