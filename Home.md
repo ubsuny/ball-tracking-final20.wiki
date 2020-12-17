@@ -81,7 +81,7 @@ For our particular problem, yes. An analytical solution can be derived from the 
 
 ## What do we use?
 
-Our goal was to simulate a ball thrown, and feed in its data matrix into an algorithm that would track the ball's position.
+Our goal was to simulate a ball being thrown, and feed the data matrix into an algorithm that would track the ball's position.
 
 ## Derive the Physics
 
