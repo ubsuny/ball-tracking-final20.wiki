@@ -4,7 +4,7 @@
 
 This project was created to fulfill the requirements of the _University at Buffalo's Computational Physics_ class final project.
 
-Our goal is simple - to develop an algorithm that can track the trajectory of the ball. However, before we can jump into this, we need to possess a solid understanding of what object tracking is.
+Our goal is simple - to develop an algorithm that can track the trajectory of a ball. However, before we can jump into this, we need to possess a solid understanding of what object tracking is.
 
 ### Object Tracking
 
@@ -45,12 +45,9 @@ This algorithm is more complex than the one listed above. It differs in that it 
 In the Particle Filtering Algorithm, the set of 'particles' represent the posterior distribution of some stochastic process. In our case, this stochastic process is the trajectory of the ball. Each particle has an associated weight, which tells us about the likelihood of that particle being sampled by the probability density function. In our problem, each state represents the position of the ball at a given time instance.
 
 Below is a graphic which explains the thought process behind the Particle Filtering Algorithm:
+![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/Particle%20Filter%20Graphic.png)
 
-![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/ParticleFilterGraphic.png)
-
-In the image above, each of these distributions occur at a specific time step.
-
-For a nonlinear and non-Gaussian models, we need to approximate the posterior distribution. Below, the posterior distribution is approximated as 
+For nonlinear and non-Gaussian models, we need to approximate the posterior distribution. Below, the posterior distribution is approximated as 
 
 ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/posterior.png)
 
