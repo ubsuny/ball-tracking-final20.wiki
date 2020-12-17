@@ -22,26 +22,6 @@ With so many algorithms to choose from, we must develop (or choose) one that mak
 
 To further illustrate our problem, let's take a look at the physics, shall we?
 
-## Derive the Physics
-
-This is a simple simulation of a ball being thrown. The ball's x-position (its horizontal distance from origin), and its y-position (vertical distance from origin), represents the ball's position at an instant in time. With time coming into the equation, the data entering our algorithm will be 3-dimensional and will represent a sequence of 'snapshots' of the ball's trajectory over time.
-
-Below, we simulate the trajectory of a ball being thrown with a given set of initial conditions.
-
-![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/BallTraj.png)
-
-The trajectory equations are basic kinematic equations from physics,![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/kinematic1.png "width=1mm")
-
-The above equation is used to calculate both x and y separately. x = initial velocity of x * time + 0.5 * the acceleration in the x direction * time squared.  Of course, we know from physics that a ball throw will have no acceleration in the x direction, so the equation simplifies to x = initial velocity of x * time for as long as the ball hasn't hit the ground. For the y coordinate, y = initial velocity of y * time + 0.5 * the acceleration in the y direction * time squared.
-
-![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/time.png)
-
-Where h is the maximum height obtained, and g is the acceleration due to gravity in the y direction.  This equation for t max, the time it takes for the ball to hit the ground, is actually multiplied by two as the path of the ball is symmetric and starts from ground, flies up to y max, and then falls down again.
-
-A square matrix is created for each time step.  The ball's position is put into integer grid boxes, rounding its actual position out to the lower integer.  Essentially, we're discretizing the data.  A '1' was placed in the single position where the ball was located in each square frame, the rest of the matrix filled with zeros.
-
-This matrix was the only piece of information to carry over to the tracking algorithm.
-
 ## What computational solutions / algorithms are available?
 **1. Scipy.sparse.find(A)**
 
@@ -108,6 +88,27 @@ _Cons:_
 For our particular problem, yes. An analytical solution can be derived from the kinematic equations, this is simply due to the nature of our problem. When it comes to finding an analytical solution to tracking a ball being kicked around in a video, I highly doubt that one would exist. 
 
 ## What do we use?
+
+## Derive the Physics
+
+This is a simple simulation of a ball being thrown. The ball's x-position (its horizontal distance from origin), and its y-position (vertical distance from origin), represents the ball's position at an instant in time. With time coming into the equation, the data entering our algorithm will be 3-dimensional and will represent a sequence of 'snapshots' of the ball's trajectory over time.
+
+Below, we simulate the trajectory of a ball being thrown with a given set of initial conditions.
+
+![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/BallTraj.png)
+
+The trajectory equations are basic kinematic equations from physics,![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/kinematic1.png "width=1mm")
+
+The above equation is used to calculate both x and y separately. x = initial velocity of x * time + 0.5 * the acceleration in the x direction * time squared.  Of course, we know from physics that a ball throw will have no acceleration in the x direction, so the equation simplifies to x = initial velocity of x * time for as long as the ball hasn't hit the ground. For the y coordinate, y = initial velocity of y * time + 0.5 * the acceleration in the y direction * time squared.
+
+![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/time.png)
+
+Where h is the maximum height obtained, and g is the acceleration due to gravity in the y direction.  This equation for t max, the time it takes for the ball to hit the ground, is actually multiplied by two as the path of the ball is symmetric and starts from ground, flies up to y max, and then falls down again.
+
+A square matrix is created for each time step.  The ball's position is put into integer grid boxes, rounding its actual position out to the lower integer.  Essentially, we're discretizing the data.  A '1' was placed in the single position where the ball was located in each square frame, the rest of the matrix filled with zeros.
+
+This matrix was the only piece of information to carry over to the tracking algorithm.
+
 **The Tracking Algorithm**
 
 The tracking algorithm was designed to take the matrix from the above simulation and feed out the coordinate in the trajectory matrix of where the ball was located in each time frame.  For each time frame of the square matrix, the ball's single location had a '1' and all other places a zero.  
