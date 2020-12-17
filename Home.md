@@ -148,7 +148,9 @@ Our algorithm does the exact same thing as numpy.nonzero, which returns the indi
 
 3. Simple Online and Real-Time tracking (SORT) algorithm: https://arxiv.org/abs/1602.00763
 
-4. A brief overview of the dot product: https://tutorial.math.lamar.edu/classes/calcii/dotproduct.aspx
+4. Equation images were taken from the following source, and reedited to appear in black: https://www.physicsclassroom.com/class/1DKin/Lesson-6/Kinematic-Equations
 
-5. An overview of Numpy's nonzero function: https://numpy.org/doc/stable/reference/generated/numpy.nonzero.html
+5. A brief overview of the dot product: https://tutorial.math.lamar.edu/classes/calcii/dotproduct.aspx
+
+6. An overview of Numpy's nonzero function: https://numpy.org/doc/stable/reference/generated/numpy.nonzero.html
 
