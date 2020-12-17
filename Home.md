@@ -18,10 +18,6 @@ Examples of Object Detection algorithms:
 3. Speeded Up Robust Feature (SURF)
 4. Fast R-CNN
 
-With so many algorithms to choose from, we must develop (or choose) one that makes sense for our problem. Our problem is relatively simple, we wish to track the trajectory of the ball. This problem in particular is something that is very easy for us to solve. We can simply represent the ball as a '1', with all other entries being zero. In that case, we'd be dealing with a sparse matrix. We can take advantage of this structure, allowing us to find the element with relative ease.
-
-To further illustrate our problem, let's take a look at the physics, shall we?
-
 ## What computational solutions / algorithms are available?
 **1. Scipy.sparse.find(A)**
 
