@@ -21,9 +21,9 @@ Examples of Object Detection algorithms:
 ## What computational solutions / algorithms are available?
 **1. Scipy.sparse.find(A)**
 
-This algorithm sits within the scipy.sparse package. As a result, it only operates on sparse matrices - returning the indices of the nonzero element 'A'. By being a method within the sparse matrix class, it can take advantage of the way in which the sparse matrices are stored. This is very important since sparse matrices have the potential to reduce the complexity of 'finding' an element. Instead of iterating through each column and each row, we can take advantage of the structure of the matrix.
+This algorithm sits within the scipy.sparse package. As a result, it only operates on sparse matrices - returning the indices of the nonzero element 'A'. By being a method within the 'sparse' class, it takes advantage of the way in which the sparse matrices are stored. This is very important since sparse matrices have the potential to reduce the time complexity of 'finding' an element. Instead of iterating through each column and each row, we can use this structure to our advantage.
 
-In our problem, we're tasked with finding the nonzero element of matrix - the indices of the element being the ball's trajectory at an instance in time. In regard to finding the nonzero element and retrieving the ball's position, this method is perfect. More specifically, since we are looking for a single nonzero element, we don't have to worry about running into an error (e.g. having multiple nonzero elements with the same value).
+In our problem, we're tasked with finding the nonzero element of multiple matrices - the indices of the element being indicative of the ball's trajectory at an instance in time. In regard to finding the nonzero element and retrieving the ball's position, this method is perfect. More specifically, since we are looking for a single nonzero element, we don't have to worry about running into an error (e.g. having multiple nonzero elements with the same value).
 
 ### Pros and Cons:
 _Pros:_
@@ -32,13 +32,13 @@ _Pros:_
 
 _Cons:_
 * Has very limited use
-* Deals with sparse matrices, applications of interest to us (e.g. object tracking) aren't sparse typically
+* Deals with sparse matrices, applications of interest to us (e.g. object tracking) aren't typically sparse.
 
 **2. Particle Filtering Algorithm**
      
 This algorithm is more complex than the one listed above. It differs in that it has a broader range of applications, as well as possessing the ability to operate on a video sequence (e.g. if we're dealing with a video sequence in color, this algorithm is better equipped to help us with tracking the movement of an object).
      
-In the Particle Filtering Algorithm, the set of 'particles' represent the posterior distribution of some stochastic process. In our case, this stochastic process is the trajectory of the ball. Each particle has an associated weight, which tells us about the likelihood of that particle being sampled by the probability density function. In our problem, each state represents the position of the ball at a given time instance.
+In the Particle Filtering Algorithm, the set of 'particles' represent the posterior distribution of some stochastic process. In our case, this stochastic process is the trajectory of the ball. Each particle has an associated weight, which tells us about the likelihood of that particle being sampled by the probability density function. In our problem, each state represents the position of the ball at an instance in time.
 
 Below is a graphic which explains the thought process behind the Particle Filtering Algorithm:
 ![](https://github.com/ubsuny/ball-tracking-final20/blob/main/Images/Particle%20Filter%20Graphic.png)
@@ -46,11 +46,11 @@ Below is a graphic which explains the thought process behind the Particle Filter
 ### Pros and Cons:
 _Pros:_
 * Can operate on video sequences
-* Works for high-dimensional systems
+* Works for high-dimensional systems (i.e. independent of system-size)
 
 _Cons:_
 * Computationally expensive
-* Difficult to measure performance of Particle Filter
+* Difficult to measure performance of a Particle Filter
 
 **3. Simple Online and Real-Time Tracking (SORT) algorithm**
 
@@ -73,7 +73,7 @@ _Cons:_
 
 ## Are there any analytical solutions?
    
-For our particular problem, yes. An analytical solution can be derived from the kinematic equations, this is simply due to the nature of our problem. When it comes to finding an analytical solution to tracking a ball being kicked around in a video, I highly doubt that one would exist. 
+For our particular problem, yes. An analytical solution can be derived from the kinematic equations, this is simply due to the nature of our problem. However, when it comes to finding an analytical solution to tracking a ball being kicked around in a video, I highly doubt that one would exist. 
 
 ## What do we use?
 
