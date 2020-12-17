@@ -61,7 +61,7 @@ _Cons:_
 This algorithm can track multiple objects efficiently, allowing for online and realtime applications. Additionally, it combines the basic principles of the Kalman Filter and Hungarian algorithm.
 
 The methodology is as follows:
-* Detection - utilizes the Faster Region Convolutional Neural Network framework
+* Detection - utilizes the Faster Region Convolutional Neural Network (CNN) framework
 * Propagate Objects into Future Frames - once detected, bounding boxes are used to update the target state via a Kalman Filter
 * Associate Current Detections and w/ Existing Objects - Assignment is solved via the Hungarian algorithm 
 * Manage the Lifespan of Tracked Objects 
@@ -72,6 +72,8 @@ _Pros:_
 * Computational efficient
 
 _Cons:_
+* Training the CNN is computationally expensive
+* Requires a large dataset to train the CNN
 
 ## Are there any analytical solutions?
    
